@@ -13,8 +13,8 @@ export default function Footer() {
       <div className="container">
         <div className="footer__grid">
           <div>
-            <h3>Brand</h3>
-            <p>Short description of what your site is about.</p>
+            <h3>Bharat Digital Work</h3>
+            <p>We build stunning, responsive websites and deliver result-driven digital marketing solutions to help your business grow online, attract more customers, and strengthen your brand presence.</p>
           </div>
 
           {columns.map((col) => (
